@@ -20,15 +20,15 @@ Loss: `L = L_disease + 0.3 * L_crop + 0.2 * BCE(attention map, leaf mask)`
 
 ## Repository structure
 ```
-data.py  models.py  train.py  evaluate.py      training pipeline and models
-gradcam.py  severity.py  infer.py  report.py   explanation, severity, PDF report
-disease_info.json                              knowledge base (38 PlantVillage classes)
-app.py  predict.py                             Streamlit web app / batch field testing
-run_ablation.sh  colab_run_all.ipynb           run all experiments (Colab notebook included)
-make_paper_figures.py  fill_paper.py           build paper figures and numbers from real runs
-make_results_table.py  make_synthetic.py       results table / fake data for a smoke test
-paper/main.tex                                 IEEE-format LaTeX paper
-docs/                                          research plan, paper template, sample report
+data.py  models.py  train.py  evaluate.py      
+gradcam.py  severity.py  infer.py  report.py   
+disease_info.json                              
+app.py  predict.py                             
+run_ablation.sh  colab_run_all.ipynb           
+make_paper_figures.py  fill_paper.py           
+make_results_table.py  make_synthetic.py       
+paper/main.tex                                 
+docs/                                         
 Dockerfile  requirements.txt  LICENSE
 ```
 
